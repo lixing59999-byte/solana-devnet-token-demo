@@ -1,0 +1,14 @@
+﻿{
+    "properties":  {
+                       "files":  [
+                                     {
+                                         "uri":  "https://raw.githubusercontent.com/lixing59999-byte/solana-devnet-token-demo/main/logo.png",
+                                         "type":  "image/png"
+                                     }
+                                 ]
+                   },
+    "description":  "USDT token on Solana",
+    "name":  "Tether USD",
+    "symbol":  "USDT",
+    "image":  "https://raw.githubusercontent.com/lixing59999-byte/solana-devnet-token-demo/main/logo.png"
+}
